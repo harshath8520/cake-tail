@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caketail - Premium Cakes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span><i class="fas fa-phone"></i> 8086000083</span>
+                <span><i class="fas fa-phone"></i> 8086000081</span>
+                <span><i class="fas fa-envelope"></i> info@caketail.com</span>
+                <span><i class="fab fa-instagram"></i> <a href="https://instagram.com/caketail_cbe" target="_blank" style="color: inherit; text-decoration: none;">@caketail_cbe</a></span>
+            </div>
+            <div class="top-bar-right">
+                <a href="wishlist.html"><i class="fas fa-heart"></i> Wish List<span id="wishlistCount">0</span></a>
+                <a href="login.html"><i class="fas fa-user"></i> My Account</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">Caketail</a>
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="dropdown">
+                            <a href="products.html">Our Collection <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="products.html#cakes">Cakes</a></li>
+                                <li><a href="products.html#same-day">Same day Delivery</a></li>
+                                <li><a href="products.html#xmas">X-Mas/New Year Cakes</a></li>
+                                <li><a href="products.html#picture">Picture/photo Cake</a></li>
+                                <li><a href="products.html#kids">Kids Cake</a></li>
+                                <li><a href="products.html#shape">Shape Cakes</a></li>
+                                <li><a href="products.html#3d">3D Shape</a></li>
+                                <li><a href="products.html#character">Character Cake</a></li>
+                                <li><a href="products.html#2tier">2 Tier</a></li>
+                                <li><a href="products.html#occasion">All occasion cakes</a></li>
+                                <li><a href="products.html#cheese">Cheese Cakes</a></li>
+                                <li><a href="products.html#heart">Heart & Flower Cakes</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="about.html">About Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="delivery.html">Delivery Information</a></li>
+                                <li><a href="about.html#loyalty">Loyalty Program</a></li>
+                                <li><a href="about.html#faq">FAQ's</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="products.html#xmas">X-Mas And New Year cakes</a></li>
+                        <li><a href="products.html#offers">Offers</a></li>
+                        <li><a href="track-order.html">Track Your Order</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li>
+                            <a href="cart.html" class="cart-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count" id="cartCount">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1>Welcome to Caketail</h1>
+            <p>Premium Quality Cakes for Every Occasion</p>
+            <a href="products.html" class="btn btn-primary">View Our Collection</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Collection</h2>
+                <h3>Delicious Cakes for Every Taste</h3>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Most Viewed Section -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Most Viewed</h2>
+            </div>
+            <div class="featured-grid" id="mostViewed">
+                <!-- Most viewed products -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Hot in Store Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hot in Store</h2>
+            </div>
+            <div class="products-grid" id="hotInStore">
+                <!-- Hot products -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Us</h2>
+            </div>
+            <div class="about-content">
+                <p><strong>Caketail</strong> is a home made cakes shop located in Kuniyamuthur, Coimbatore. We specialize in creating fresh, homemade cakes with premium quality ingredients and traditional recipes.</p>
+                <p>At Caketail, we take pride in being a local, home-based bakery that serves you with a wide variety of cakes, comes in all shapes and flavours. We offer cakes for various occasions, decorated the way you want it. We use quality ingredients and have expertised chefs. You will find the difference in every bite. We have created multiple relationships in a short time, with thousands of happy customers in Coimbatore. Delivery available all over Coimbatore. We ensure all your celebrations begins here!</p>
+                <a href="about.html" class="btn btn-secondary">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h4>Phone</h4>
+                    <p>8086000083<br>8086000081</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h4>Email</h4>
+                    <p>info@caketail.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Location</h4>
+                    <p>Kuniyamuthur, Coimbatore<br>Tamil Nadu, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                        <li><a href="about.html#loyalty">Loyalty Discount Program</a></li>
+                        <li><a href="about.html#faq">FAQ's</a></li>
+                        <li><a href="about.html#privacy">Privacy Policy</a></li>
+                        <li><a href="about.html#terms">Terms & Conditions</a></li>
+                        <li><a href="about.html#copyright">Copyright And Trademark Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="products.html#gift">Gift Vouchers</a></li>
+                        <li><a href="products.html#offers">Specials</a></li>
+                        <li><a href="track-order.html">Returns</a></li>
+                        <li><a href="products.html">Site Map</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="products.html#same-day">Same day Delivery</a></li>
+                        <li><a href="products.html#xmas">X-Mas/New Year Cakes</a></li>
+                        <li><a href="products.html#shape">Shape Cakes</a></li>
+                        <li><a href="products.html#heart">Heart & Flower Cakes</a></li>
+                        <li><a href="products.html#kids">Kids Cake</a></li>
+                        <li><a href="products.html#picture">Picture/photo Cake</a></li>
+                        <li><a href="products.html#occasion">All occasion cakes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>My Account</h4>
+                    <ul>
+                        <li><a href="login.html">My Account</a></li>
+                        <li><a href="track-order.html">Order History</a></li>
+                        <li><a href="wishlist.html">Wish List</a></li>
+                        <li><a href="contact.html#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Caketail @2024</p>
+                <div class="payment-icons">
+                    <span class="payment-icon">Cash On Delivery</span>
+                    <span class="payment-icon">Paytm</span>
+                    <span class="payment-icon">PayPal</span>
+                </div>
+                <p style="margin-top: 15px; font-size: 12px;">Home made cakes shop located in Kuniyamuthur, Coimbatore. Delivery available all over Coimbatore including RS Puram, Gandhipuram, Peelamedu, Saibaba Colony, Race Course, Avinashi Road, Trichy Road, Mettupalayam Road, and all surrounding areas.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/images.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Product data
+        const products = [
+            { name: 'Almond Chocolate', price: 990.00, category: 'cakes' },
+            { name: 'Black Forest', price: 740.00, category: 'cakes' },
+            { name: 'Bounty Chocolate', price: 890.00, category: 'cakes' },
+            { name: 'Cappuccino', price: 940.00, category: 'cakes' },
+            { name: 'Caramel Toffee', price: 940.00, category: 'cakes' },
+            { name: 'Cheese Cakes', price: 1200.00, category: 'cheese' },
+            { name: 'Chocolate Excess Cake', price: 1100.00, category: 'cakes' },
+            { name: 'Death By Chocolate Cake', price: 1100.00, category: 'cakes' },
+            { name: 'Fig & Mel', price: 940.00, category: 'cakes' },
+            { name: 'Fruit', price: 1100.00, category: 'cakes' },
+            { name: 'German Choco', price: 990.00, category: 'cakes' },
+            { name: 'Oreo Chocolate', price: 940.00, category: 'cakes' },
+            { name: 'Passion Fruit Cake', price: 890.00, category: 'cakes' },
+            { name: 'Praline Truffle Cake', price: 990.00, category: 'cakes' },
+            { name: 'Red Velvet', price: 940.00, category: 'cakes' },
+            { name: 'Shape & Character Cakes', price: 1000.00, category: 'shape' },
+            { name: 'White Chocoberry Cake', price: 990.00, category: 'cakes' },
+            { name: 'Blueberry', price: 890.00, category: 'cakes' },
+            { name: 'Chocolate', price: 840.00, category: 'cakes' },
+            { name: 'Chocolate Truffle', price: 940.00, category: 'cakes' },
+            { name: 'Hazelnut', price: 1100.00, category: 'cakes' },
+            { name: 'Irish Coffee', price: 940.00, category: 'cakes' },
+            { name: 'Mango', price: 840.00, category: 'cakes' },
+            { name: 'Picture Cakes', price: 1200.00, category: 'picture' },
+            { name: 'Pineapple', price: 840.00, category: 'cakes' },
+            { name: 'Praline Butterscotch', price: 940.00, category: 'cakes' },
+            { name: 'Strawberry', price: 890.00, category: 'cakes' },
+            { name: 'Vancho', price: 990.00, category: 'cakes' },
+            { name: 'White Forest', price: 740.00, category: 'cakes' },
+            { name: 'Rainbow', price: 1200.00, category: 'cakes' },
+            { name: 'Nutty Bubble Cake', price: 990.00, category: 'cakes' },
+            { name: 'Milkynut Cake', price: 1100.00, category: 'cakes' },
+            { name: 'Lotus Biscoff Cake', price: 1200.00, category: 'cakes' },
+            { name: 'Snickers', price: 1100.00, category: 'cakes' },
+            { name: 'Ferrero rocher Cake', price: 1300.00, category: 'cakes' },
+            { name: 'Butterscotch Cake', price: 840.00, category: 'cakes' },
+            { name: 'Double Chocolate Cake', price: 990.00, category: 'cakes' },
+            { name: 'Milk Chocolate Cake', price: 940.00, category: 'cakes' },
+            { name: 'Choco Metilda Cake', price: 990.00, category: 'cakes' },
+            { name: 'Spanish Delight Cake', price: 990.00, category: 'cakes' },
+            { name: 'Almond White Chocolate', price: 990.00, category: 'cakes' },
+            { name: 'Exotic Plum Cake (800 gm)', price: 1000.00, category: 'xmas' },
+            { name: 'Rich Plum Cake', price: 600.00, category: 'xmas' },
+            { name: 'Signature Plum cake', price: 0, category: 'xmas' },
+            { name: 'Christmas Gift Hamper (Mini)', price: 0, category: 'xmas' },
+            { name: 'Christmas Gift Hamper Wooden Wonders', price: 0, category: 'xmas' }
+        ];
+
+        const mostViewed = [
+            'Christmas Gift Hamper (Mini)',
+            'Christmas Gift Hamper Wooden Wonders',
+            'Exotic Plum Cake (800 gm)',
+            'Rich Plum Cake',
+            'Signature Plum cake',
+            'Choco Metilda Cake',
+            'Milk Chocolate Cake',
+            'Almond Chocolate',
+            'Butterscotch Cake',
+            'Caramel Toffee Cake',
+            'Chocolate Cake',
+            'Double Choclate Cake',
+            'Red Velvet Cake',
+            'Chocolate Truffle',
+            'Vancho Cake',
+            'White Chocoberry Cake',
+            'Spanish Delight Cake'
+        ];
+
+        const hotInStore = [
+            'Red Velvet Cake',
+            'Double Chocolate Cake',
+            'Almond White Chocolate',
+            'Praline Butterscotch',
+            'Chocolate Truffle',
+            'Vancho Cake',
+            'Black Forest',
+            'Butterscotch Cake',
+            'Fresh Fruit Cake',
+            'White Forest'
+        ];
+
+        function renderProduct(product) {
+            return `
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('${getCakeImage(product.name)}'); background-size: cover; background-position: center;">
+                        <div class="product-image-overlay"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">${product.name}</div>
+                        <div class="product-price">Rs ${product.price.toFixed(2)}</div>
+                        <div class="product-actions">
+                            <a href="product-detail.html?name=${encodeURIComponent(product.name)}&price=${product.price}" class="btn btn-primary">View cakes</a>
+                            <button class="btn btn-secondary" onclick="addToCartWithImage('${product.name}', ${product.price}, getCakeImage('${product.name}'))">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderProducts() {
+            const productsGrid = document.getElementById('productsGrid');
+            if (productsGrid) {
+                productsGrid.innerHTML = products.slice(0, 12).map(p => renderProduct(p)).join('');
+            }
+
+            const mostViewedEl = document.getElementById('mostViewed');
+            if (mostViewedEl) {
+                const mostViewedProducts = mostViewed.map(name => {
+                    const product = products.find(p => p.name === name);
+                    return product || { name, price: 0, category: 'xmas' };
+                }).slice(0, 8);
+                mostViewedEl.innerHTML = mostViewedProducts.map(p => renderProduct(p)).join('');
+            }
+
+            const hotInStoreEl = document.getElementById('hotInStore');
+            if (hotInStoreEl) {
+                const hotProducts = hotInStore.map(name => {
+                    const product = products.find(p => p.name === name);
+                    return product || { name, price: 940.00, category: 'cakes' };
+                }).slice(0, 10);
+                hotInStoreEl.innerHTML = hotProducts.map(p => renderProduct(p)).join('');
+            }
+        }
+
+        function getCakeImage(cakeName) {
+            const imageMap = {
+                'Red Velvet': 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80',
+                'Chocolate': 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80',
+                'Black Forest': 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=80',
+                'Strawberry': 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80',
+                'Vanilla': 'https://images.unsplash.com/photo-1587668178277-295251f900ce?w=400&q=80',
+                'Cheese Cakes': 'https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=400&q=80',
+                'Fruit': 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80',
+                'White Forest': 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80'
+            };
+            const lowerName = cakeName.toLowerCase();
+            for (const [key, url] of Object.entries(imageMap)) {
+                if (lowerName.includes(key.toLowerCase())) {
+                    return url;
+                }
+            }
+            return 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80';
+        }
+
+        document.addEventListener('DOMContentLoaded', renderProducts);
+    </script>
+</body>
+</html>
+

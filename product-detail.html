@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail - Caketail</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span><i class="fas fa-phone"></i> 8086000083</span>
+                <span><i class="fas fa-phone"></i> 8086000081</span>
+                <span><i class="fas fa-envelope"></i> info@caketail.com</span>
+                <span><i class="fab fa-instagram"></i> <a href="https://instagram.com/caketail_cbe" target="_blank" style="color: inherit; text-decoration: none;">@caketail_cbe</a></span>
+            </div>
+            <div class="top-bar-right">
+                <a href="wishlist.html"><i class="fas fa-heart"></i> Wish List<span id="wishlistCount">0</span></a>
+                <a href="login.html"><i class="fas fa-user"></i> My Account</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">Caketail</a>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="products.html">Our Collection</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li>
+                            <a href="cart.html" class="cart-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count" id="cartCount">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="product-detail-content" id="productDetail">
+            <!-- Product will be loaded here -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html">All Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>My Account</h4>
+                    <ul>
+                        <li><a href="login.html">My Account</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Caketail @2024</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/images.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        function getUrlParams() {
+            const params = new URLSearchParams(window.location.search);
+            return {
+                name: params.get('name') || 'Cake',
+                price: parseFloat(params.get('price')) || 0
+            };
+        }
+
+        function renderProductDetail() {
+            const { name, price } = getUrlParams();
+            const productDetail = document.getElementById('productDetail');
+            
+            const descriptions = {
+                'Red Velvet Cake': 'A fiery beauty in red. This is vanilla sponge with crunchy filling, topped off with an eye illuminating layer of cream.',
+                'Black Forest': 'The black forest with a Caketail twist. Chocolate sponge cake layered with the lightest whipped cream and a glorious topping of chocolate flakes.',
+                'Chocolate Truffle': 'On the days you feel low, this one can get your spirits back up again. Chocolate cake with slick layers of cream and truffle topped off with a placid layer.',
+                'Praline Butterscotch': 'White sponge with a delicious filling of butterscotch. Covered in whipped cream and an excess of praline on the sides.',
+                'White Forest': 'Vanilla cake with a snowy covering of whipped cream. The sides are adorned with white chocolate, topped off with bright red cherries. The classic white forest.',
+                'Butterscotch Cake': 'A fiery beauty. This is vanilla sponge with crunchy filling of butterscotch, topped off with an eye illuminating layer of butterscotch.',
+                'Fresh Fruit Cake': 'Light vanilla cake with a lush layer of whipped cream. The cake is taken a level up with slick layers of fresh fruit filling topped off with a small fruit decoration.',
+                'Double Chocolate Cake': 'You just can\'t have enough of the good things in life. So what\'s stopping you from trying Caketail\'s Double Chocolate Cake. It\'s an excess of everything chocolate.'
+            };
+
+            const description = descriptions[name] || `Delicious ${name} made with premium ingredients. Perfect for any occasion. At Caketail, we use quality ingredients and have expertised chefs. You will find the difference in every bite.`;
+
+            productDetail.innerHTML = `
+                <div class="product-detail-image" style="background-image: url('${getCakeImage(name)}'); background-size: cover; background-position: center;"></div>
+                <div class="product-detail-info">
+                    <h1>${name}</h1>
+                    <div class="product-detail-price">Rs ${price > 0 ? price.toFixed(2) : 'Contact for Price'}</div>
+                    <div class="product-detail-description">
+                        <p>${description}</p>
+                        <p>At Caketail, we use quality ingredients and have expertised chefs. You will find the difference in every bite.</p>
+                    </div>
+                    <div class="product-detail-actions">
+                        ${price > 0 ? `
+                            <div class="quantity-selector">
+                                <label>Quantity:</label>
+                                <div class="quantity-control">
+                                    <button class="quantity-btn" onclick="updateQty(-1)">-</button>
+                                    <input type="number" id="quantity" value="1" min="1" class="quantity-input">
+                                    <button class="quantity-btn" onclick="updateQty(1)">+</button>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" onclick="addToCartWithQty(); addToCartWithImage('${name}', ${price}, getCakeImage('${name}'))">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        ` : ''}
+                        <button class="btn btn-secondary" onclick="addToWishlist('${name}')">
+                            <i class="fas fa-heart"></i> Add to Wish List
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function updateQty(change) {
+            const qtyInput = document.getElementById('quantity');
+            const currentQty = parseInt(qtyInput.value) || 1;
+            const newQty = Math.max(1, currentQty + change);
+            qtyInput.value = newQty;
+        }
+
+        function addToCartWithQty() {
+            const { name, price } = getUrlParams();
+            const qty = parseInt(document.getElementById('quantity').value) || 1;
+            const imageUrl = getCakeImage(name);
+            for (let i = 0; i < qty; i++) {
+                addToCart(name, price, imageUrl);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', renderProductDetail);
+        window.updateQty = updateQty;
+        window.addToCartWithQty = addToCartWithQty;
+    </script>
+</body>
+</html>
+
